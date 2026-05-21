@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Anurika 👋
 
-<!--
-**Nurik-tech/Nurik-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a full-stack software engineer focused on building SaaS products, mobile applications, backend systems, and practical software solutions.
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+React · Next.js · TypeScript · Flutter · Dart · Python · Java · C++ · SQL · Supabase · PostgreSQL · REST APIs · Tailwind CSS · Stripe · Paystack · Resend · Git · Vercel · AWS
+
+## Featured Work
+
+### Rikly
+Production SaaS platform built with Next.js, TypeScript, Supabase, Stripe, Paystack, Resend, and Vercel.
+
+Live: https://rikly.app
+
+### Portfolio
+Modern software engineering portfolio showcasing selected projects, technical skills, and certifications.
+
+Live: https://anurika.dev
+
+## What I’m interested in
+
+- Full-stack engineering
+- Backend development
+- Mobile app development
+- SaaS products
+- Product engineering
+- Cloud and API integrations
+
+## Contact
+
+Portfolio: https://anurika.dev  
+LinkedIn: https://www.linkedin.com/in/anurika-osuji/
